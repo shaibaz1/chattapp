@@ -1,7 +1,7 @@
-streamlit
-firebase-admin
-google-cloud-firestore
-requests
-git add requirements.txt
-git commit -m "Added dependencies"
-git push
+streamlit==1.39.0
+firebase-admin==6.5.0
+google-cloud-firestore==2.16.0
+requests==2.32.3
+streamlit-option-menu==0.3.12
+streamlit-extras==0.4.3
+
