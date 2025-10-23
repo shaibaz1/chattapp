@@ -647,4 +647,5 @@ if st.session_state["login_success"]:
                         unsafe_allow_html=True)
             st.markdown("### 💼 Professional Chat")
             st.markdown("Select a conversation to start messaging")
+
             st.markdown('</div>', unsafe_allow_html=True)
